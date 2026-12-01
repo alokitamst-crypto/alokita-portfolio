@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ritaj Iqbal Alokita</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Rubik+Wet+Paint&family=Special+Elite&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-intro">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="goo"><feGaussianBlur in="SourceGraphic" stdDeviation="1.1" result="b"/><feColorMatrix in="b" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 14 -5"/></filter></defs></svg>
+
+<!-- ============ INTRO: broken cassette ============ -->
+<section id="intro" aria-label="Intro">
+  <svg class="stage" viewBox="0 0 700 520" role="img" aria-label="A broken, torn cassette player spilling its tape">
+    <defs>
+      <clipPath id="clipL"><polygon points="0,0 330,0 355,60 320,120 350,190 315,260 345,340 360,520 0,520"/></clipPath>
+      <clipPath id="clipR"><polygon points="700,0 330,0 355,60 320,120 350,190 315,260 345,340 360,520 700,520"/></clipPath>
+      <g id="cassette">
+        <rect x="120" y="40" width="460" height="290" rx="18" fill="#2b2622" stroke="#0a0908" stroke-width="4"/>
+        <rect x="150" y="68" width="400" height="140" rx="6" fill="#d8ccae"/>
+        <path d="M165 100h370M165 125h370M165 150h250" stroke="#8a7d5e" stroke-width="1.4" fill="none"/>
+        <text x="170" y="96" font-family="Reenie Beanie, cursive" font-size="30" fill="#3a2a25">mixtape: in utero, 3am</text>
+        <rect x="235" y="112" width="230" height="74" rx="37" fill="#0d0b0a"/>
+        <g class="reel" style="transform-origin:270px 149px"><circle cx="270" cy="149" r="26" fill="#cfc4a6"/><path d="M270 149v-24M270 149l21 12M270 149l-21 12" stroke="#2b2622" stroke-width="5"/><circle cx="270" cy="149" r="7" fill="#0d0b0a"/></g>
+        <g class="reel" style="transform-origin:430px 149px"><circle cx="430" cy="149" r="26" fill="#cfc4a6"/><path d="M430 149v-24M430 149l21 12M430 149l-21 12" stroke="#2b2622" stroke-width="5"/><circle cx="430" cy="149" r="7" fill="#0d0b0a"/></g>
+        <path d="M190 330l30-75h260l30 75z" fill="#1a1613" stroke="#0a0908" stroke-width="3"/>
+        <circle cx="250" cy="295" r="9" fill="#0d0b0a"/><circle cx="450" cy="295" r="9" fill="#0d0b0a"/>
+        <path d="M150 90l40 40-20 50M500 60l-30 70 40 40" stroke="#0d0b0a" stroke-width="2" fill="none"/>
+      </g>
+    </defs>
+    <g id="cass">
+      <use href="#cassette" clip-path="url(#clipL)"/>
+      <use href="#cassette" clip-path="url(#clipR)" transform="translate(14 9) rotate(3 350 190)"/>
+    </g>
+    <path id="tape" d="M270 165 C 262 330, 90 300, 150 400 S 420 455, 660 410" fill="none" stroke="#4a3426" stroke-width="40" stroke-linecap="round"/>
+    <text class="tape-text" font-family="Rubik Wet Paint, Special Elite, serif" font-size="21" fill="#e8e0cc" dy="7"><textPath href="#tape" startOffset="6%">Maybe I smell like teen spirit</textPath></text>
+  </svg>
+  <button class="skip" id="skip">skip</button>
+</section>
+
+<!-- ============ SCENE: glitch + open sign ============ -->
+<section id="scene" aria-label="Glitch scene">
+  <div class="frame" id="frame"><span class="scan"></span></div>
+  <button id="openSign" class="open-sign" aria-label="Open the portfolio"><span>OPEN</span></button>
+  <p class="hint">catch the sign. it’s open.</p>
+</section>
+
+<!-- ============ SITE ============ -->
+<main id="site" aria-label="Portfolio">
+  <svg id="utero" aria-hidden="true" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid slice"></svg>
+  <div class="vignette"></div>
+
+  <!-- PAGE 1: interests -->
+  <article class="page active" id="page1">
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+      <symbol id="plumeria" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">
+        <path d="M50 50C36 36 38 12 50 6c12 6 14 30 0 44z"/><path d="M50 50C36 38 14 38 8 50c6 12 30 14 42 0z" transform="rotate(-20 50 50)"/>
+        <path d="M50 50C36 38 14 38 8 50c6 12 30 14 42 0z" transform="rotate(72 50 50) scale(-1 1) translate(-100 0)"/>
+        <path d="M50 50C62 38 86 38 92 50c-6 12-30 14-42 0z" transform="rotate(20 50 50)"/><path d="M50 50C62 38 86 38 92 50c-6 12-30 14-42 0z" transform="rotate(-72 50 50) scale(-1 1) translate(-100 0)"/>
+        <circle cx="50" cy="50" r="3"/></g></symbol></defs></svg>
+
+    <div class="spread">
+      <header class="title-block">
+        <svg class="spiral sp1" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+        <p class="catno">Rajshahi Cantonment Public School and College</p>
+        <h1 class="vintage">Ritaj Iqbal Alokita</h1>
+        <p class="sub-italic">come as you are. these are the things I come back to.</p>
+        <svg class="flower f1" aria-hidden="true"><use href="#plumeria"/></svg>
+      </header>
+
+      <section class="sleeve" aria-labelledby="tl">
+        <svg class="spiral sp2" viewBox="-100 -100 200 200" aria-hidden="true"></svg>
+        <svg class="flower f2" aria-hidden="true"><use href="#plumeria"/></svg>
+        <h2 id="tl">Side A: interests</h2>
+        <ol class="tracks">
+          <li><span class="n">1</span><div><h3>Makeup</h3><p>colour, contour, a face for every mood</p></div><svg viewBox="0 0 64 64"><rect x="24" y="34" width="16" height="22" rx="2"/><rect x="26" y="22" width="12" height="12"/><path d="M26 22l12-12v12"/></svg></li>
+          <li><span class="n">2</span><div><h3>DIY</h3><p>making it myself, thread, glue and patience</p></div><svg viewBox="0 0 64 64"><circle cx="18" cy="48" r="8"/><circle cx="46" cy="48" r="8"/><path d="M23 42L44 8M41 42L20 8"/></svg></li>
+          <li><span class="n">3</span><div><h3>Nail art</h3><p>ten small canvases</p></div><svg viewBox="0 0 64 64"><path d="M20 58V22a12 12 0 0124 0v36z"/><path d="M32 26l3 6 6 1-5 4 1 6-5-3-5 3 1-6-5-4 6-1z"/></svg></li>
+          <li><span class="n">4</span><div><h3>Writing</h3><p>notebooks full of half-finished lines</p></div><svg viewBox="0 0 64 64"><path d="M50 8C30 14 20 30 16 52l4 2c4-8 10-12 16-14-6 0-10 0-12-2 12 0 22-8 26-30z"/><path d="M8 58h22"/></svg></li>
+          <li><span class="n">5</span><div><h3>Reading</h3><p>dog-eared pages, late at night</p></div><svg viewBox="0 0 64 64"><path d="M32 16C24 10 14 10 6 14v38c8-4 18-4 26 2 8-6 18-6 26-2V14c-8-4-18-4-26 2zM32 16v38"/></svg></li>
+          <li><span class="n">6</span><div><h3>Designing</h3><p>collage, layout, cutting things apart</p></div><svg viewBox="0 0 64 64"><path d="M32 6L12 56h40z"/><circle cx="32" cy="6" r="3"/><circle cx="12" cy="56" r="3"/><circle cx="52" cy="56" r="3"/><path d="M22 36h20"/></svg></li>
+          <li><span class="n">7</span><div><h3>Nirvana</h3><p>loud, tender, and still on repeat</p></div><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26"/><path d="M20 20l8 8M28 20l-8 8M36 20l8 8M44 20l-8 8"/><path d="M16 40q16 14 32 0"/></svg></li>
+        </ol>
+      </section>
+    </div>
+
+    <nav class="pager"><button class="turn" data-go="2">next page: where I’m headed</button></nav>
+  </article>
+
+  <!-- PAGE 2: goals, learning, photos -->
+  <article class="page paper" id="page2">
+    <div class="paper-inner">
+      <svg class="swirl s1" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 60m0-6a6 6 0 110 12 12 12 0 11-6-22 22 22 0 0128 14 34 34 0 01-44 30 44 44 0 01-24-48"/></svg>
+      <svg class="swirl s2" viewBox="0 0 120 120" aria-hidden="true"><path d="M60 60m0-6a6 6 0 110 12 12 12 0 11-6-22 22 22 0 0128 14 34 34 0 01-44 30 44 44 0 01-24-48"/></svg>
+
+      <h2 class="drip big" data-text="Where I’m headed">Where I’m headed</h2>
+
+      <section class="goal">
+        <svg viewBox="0 0 64 64" class="doodle"><path d="M16 8v18a10 10 0 0020 0V8M16 8h-4M36 8h4M26 36v8a10 10 0 0020 0v-6"/><circle cx="46" cy="32" r="6"/></svg>
+        <div>
+          <h3>Goal</h3>
+          <p>To join the medical field one day. Learning to care for people the way I care for details: patiently, and all the way down.</p>
+        </div>
+      </section>
+
+      <section class="goal">
+        <svg viewBox="0 0 64 64" class="doodle"><rect x="6" y="18" width="52" height="34" rx="5"/><circle cx="32" cy="35" r="11"/><circle cx="32" cy="35" r="4"/><path d="M22 18l4-7h12l4 7"/></svg>
+        <div>
+          <h3>Currently learning: photography</h3>
+          <p>Frangipani on green water, brick temples, lamplit ceilings. Still figuring out light. These are mine.</p>
+        </div>
+      </section>
+
+      <div class="gallery">
+        <figure class="tilt a"><img src="assets/temple.jpg" alt="Terracotta brick temple against a blue sky" loading="lazy"><figcaption>brick &amp; time</figcaption></figure>
+        <figure class="tilt b"><img src="assets/frangipani-single.jpg" alt="A single frangipani flower floating on green water" loading="lazy"><figcaption>drifting</figcaption></figure>
+        <figure class="tilt c"><img src="assets/lights.jpg" alt="Warm hanging lights and plants seen through glass" loading="lazy"><figcaption>after dark</figcaption></figure>
+        <figure class="tilt d"><img src="assets/frangipani-pair.jpg" alt="Two white frangipani flowers by a stone edge" loading="lazy"><figcaption>two of them</figcaption></figure>
+        <figure class="tilt e"><img src="assets/street.jpg" alt="Blurry street and apartment block seen from a ride" loading="lazy"><figcaption>moving too fast</figcaption></figure>
+      </div>
+
+      <nav class="pager"><button class="turn back" data-go="1">back to page one</button></nav>
+    </div>
+  </article>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
